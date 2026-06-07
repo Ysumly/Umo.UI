@@ -1,0 +1,12 @@
+{
+    "name": "com.umo.ui",
+    "version": "0.3.0",
+    "displayName": "Umo UI Framework",
+    "description": "生产级 UI 框架 — Canvas 层级管理、面板栈导航、过渡动画、遮罩系统。基于 com.umo.common 和 com.umo.managers 构建。",
+    "unity": "6000.0",
+    "keywords": ["ui", "panel", "canvas", "navigation", "transition"],
+    "dependencies": {
+        "com.umo.core": "0.3.0",
+        "com.umo.core": "0.3.0"
+    }
+}

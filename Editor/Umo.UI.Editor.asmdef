@@ -1,0 +1,12 @@
+{
+    "name": "Umo.UI.Editor",
+    "rootNamespace": "Umo.UI",
+    "references": [
+        "Umo.UI.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "autoReferenced": true
+}
