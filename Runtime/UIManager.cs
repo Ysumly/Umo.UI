@@ -49,6 +49,21 @@ namespace Umo.UI
                 _canvasLayers[layer] = canvasGO.transform;
             }
 
+            // 确保 EventSystem 存在（UGUI 交互依赖），自动适配旧/新 Input System
+            if (UnityEngine.EventSystems.EventSystem.current == null)
+            {
+                var esGO = new GameObject("EventSystem");
+                esGO.transform.SetParent(transform);
+                esGO.AddComponent<UnityEngine.EventSystems.EventSystem>();
+
+                // 检测 Input System 包是否激活，选择对应的 InputModule
+#if ENABLE_INPUT_SYSTEM
+                esGO.AddComponent<UnityEngine.InputSystem.UI.InputSystemUIInputModule>();
+#else
+                esGO.AddComponent<UnityEngine.EventSystems.StandaloneInputModule>();
+#endif
+            }
+
             // 初始化面板栈和事件总线
             _panelStack = new UIPanelStack(this);
             _eventBus = ManagerHub.Instance.Get<ManagerEventBus>();

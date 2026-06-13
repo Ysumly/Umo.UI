@@ -2,7 +2,8 @@
     "name": "Umo.UI.Runtime",
     "rootNamespace": "Umo.UI",
     "references": [
-        "Umo.Core.Runtime"
+        "Umo.Core.Runtime",
+        "Unity.InputSystem"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
